@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">AppBanHang</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Login to your account to continue your feast</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="or_continue">OR CONTINUE WITH</string>
+    <string name="login_hero_image">Burger image</string>
 </resources>
