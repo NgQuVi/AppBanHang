@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="login_background">#071A2B</color>
+    <color name="brand_orange">#F57C20</color>
+    <color name="text_primary">#081335</color>
+    <color name="text_secondary">#6E7F9A</color>
+    <color name="input_stroke">#CCD7E5</color>
+    <color name="divider">#D8E0EB</color>
 </resources>
